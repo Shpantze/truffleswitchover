@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Grafika (https://www.grafika.cc/) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="53.6" height="53.6" viewBox="0 0 70.6 70.6" preserveAspectRatio="xMidYMid meet">
+	<g transform="matrix(1, 0, 0, 1, 26.929218292236328, 24)">
+		<g transform="matrix(1, 0, 0, 1, -0.13127613067626953, 2.797940254211426)">
+			<line transform="matrix(0.16073164343833923, -0.22927148640155792, -0.22927148640155792, -0.16073164343833923, 16.211009979248047, -0.16580915451049805)" x1="-100" y1="0" x2="83.06" y2="24.11" style="fill:none;stroke:#FFFFFF;stroke-linecap:round;stroke-linejoin:round;stroke-width:50;" />
+			<line transform="matrix(-0.12075477838516235, -0.25262272357940674, -0.25262272357940674, 0.12075477838516235, -11.937614440917969, -2.500974655151367)" x1="-99.93" y1="0.15" x2="84.66" y2="7.15" style="fill:none;stroke:#FFFFFF;stroke-linecap:round;stroke-linejoin:round;stroke-width:50;" />
+		</g>
+	</g>
+</svg>

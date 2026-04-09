@@ -1,0 +1,461 @@
+{
+  "store_info": {
+    "name": "Lin's",
+    "sale_period": {
+      "start_date": "2025-09-17",
+      "end_date": "2025-09-21",
+      "description": "3-Day Sale Friday-Sunday"
+    },
+    "rewards_program": "Perks"
+  },
+  "products": [
+    {
+      "id": "pistachios_wonderful",
+      "name": "Wonderful 6oz. No Shells Select Varieties Pistachios",
+      "category": "snacks",
+      "brand": "Wonderful",
+      "size": "6 oz",
+      "price": 5.99,
+      "unit": "ea",
+      "sale_type": "3_day_sale",
+      "perks_exclusive": true,
+      "non_perks_price": 8.99
+    },
+    {
+      "id": "deli_entrees",
+      "name": "Deli Real 15 oz. Select Varieties Entrees",
+      "category": "prepared_food",
+      "brand": "Deli Real",
+      "size": "15 oz",
+      "price": 6.99,
+      "unit": "ea",
+      "sale_type": "3_day_sale",
+      "perks_exclusive": true,
+      "non_perks_price": 8.99
+    },
+    {
+      "id": "frozen_dinners",
+      "name": "Marie Callender's 10.8-13 oz. Select Varieties Frozen Dinners",
+      "category": "frozen",
+      "brand": "Marie Callender's",
+      "size": "10.8-13 oz",
+      "price": 2.67,
+      "unit": "ea",
+      "sale_type": "multi_buy",
+      "multi_buy": "2 for $3",
+      "perks_exclusive": true,
+      "non_perks_price": 4.49
+    },
+    {
+      "id": "water_dasani",
+      "name": "Dasani 24 pk. 16.9 oz. Bottles Water",
+      "category": "beverages",
+      "brand": "Dasani",
+      "size": "24 pk, 16.9 oz",
+      "price": 2.99,
+      "unit": "pk",
+      "conditions": "With Purchase of 2 or More in a Single Transaction",
+      "perks_exclusive": true,
+      "single_retail": 4.79
+    },
+    {
+      "id": "sirloin_steak",
+      "name": "Certified Angus Beef Petite Sirloin Steaks",
+      "category": "meat",
+      "brand": "Certified Angus Beef",
+      "price": 7.99,
+      "unit": "lb",
+      "discount_percent": 35,
+      "meat_grade": "certified"
+    },
+    {
+      "id": "boston_butt_roast",
+      "name": "Prime Boneless Country Style Ribs, Pork Sirloin Chops or Bone-In Pork Boston Butt Roast",
+      "category": "meat",
+      "brand": "Prime",
+      "price": 2.49,
+      "unit": "lb",
+      "discount_percent": 50,
+      "usa_origin": true
+    },
+    {
+      "id": "pork_tenderloin",
+      "name": "Prime Boneless Pork Tenderloin",
+      "category": "meat",
+      "brand": "Prime",
+      "price": 3.49,
+      "unit": "lb"
+    },
+    {
+      "id": "chicken_breast",
+      "name": "Family Pack Boneless Skinless Chicken Breast",
+      "category": "meat",
+      "price": 2.99,
+      "unit": "lb",
+      "discount_percent": 25,
+      "package_type": "family_pack"
+    },
+    {
+      "id": "berries",
+      "name": "6 oz. pkg. Blackberries or Raspberries",
+      "category": "produce",
+      "size": "6 oz pkg",
+      "price": 2.50,
+      "unit": "pkg",
+      "sale_type": "multi_buy",
+      "multi_buy": "2 for $4",
+      "discount_percent": 50
+    },
+    {
+      "id": "honeycrisp_apples",
+      "name": "Honeycrisp Apples",
+      "category": "produce",
+      "price": 1.99,
+      "unit": "lb",
+      "discount_percent": 30
+    },
+    {
+      "id": "bell_peppers",
+      "name": "Orange, Gold or Red Bell Peppers",
+      "category": "produce",
+      "price": 0.99,
+      "unit": "ea",
+      "perks_exclusive": true,
+      "non_perks_price": "4 for $5"
+    },
+    {
+      "id": "pepsi_2l",
+      "name": "2 Liter Bottles Pepsi, 7UP or A&W Products",
+      "category": "beverages",
+      "size": "2 liter",
+      "sale_type": "buy_two_get_two_free",
+      "perks_exclusive": true,
+      "single_retail": 5.49
+    },
+    {
+      "id": "fruit_snacks",
+      "name": "Black Forest 40 ct. Select Varieties Fruit Snacks",
+      "category": "snacks",
+      "brand": "Black Forest",
+      "size": "40 ct",
+      "price": 5.99,
+      "unit": "box",
+      "digital_coupon": 1.00,
+      "final_price_after_coupon": 4.99,
+      "limit": 5
+    },
+    {
+      "id": "bagged_cereal",
+      "name": "Malt-O-Meal 30-37 oz. Select Varieties Bagged Cereal",
+      "category": "breakfast",
+      "brand": "Malt-O-Meal",
+      "size": "30-37 oz",
+      "price": 3.99,
+      "unit": "bag",
+      "digital_coupon": 1.00,
+      "final_price_after_coupon": 2.99,
+      "limit": 5
+    },
+    {
+      "id": "cheese_food_club",
+      "name": "Food Club 5-8 oz. Block, Shredded or Sliced Select Varieties Cheese",
+      "category": "dairy",
+      "brand": "Food Club",
+      "size": "5-8 oz",
+      "price": 1.49,
+      "unit": "pkg",
+      "digital_coupon": 0.50,
+      "final_price_after_coupon": 0.99,
+      "limit": 5
+    },
+    {
+      "id": "bacon_thick_cut",
+      "name": "Food Club 20 oz. Select Varieties Thick Cut Bacon",
+      "category": "meat",
+      "brand": "Food Club",
+      "size": "20 oz",
+      "price": 4.99,
+      "unit": "pkg",
+      "digital_coupon": 1.00,
+      "final_price_after_coupon": 3.99,
+      "limit": 5
+    },
+    {
+      "id": "pasta_sauce",
+      "name": "Classico 15-26 oz. Select Varieties Pasta Sauce",
+      "category": "pantry",
+      "brand": "Classico",
+      "size": "15-26 oz",
+      "price": 1.99,
+      "unit": "jar",
+      "digital_coupon": 0.50,
+      "final_price_after_coupon": 1.49,
+      "limit": 5
+    },
+    {
+      "id": "lunchables",
+      "name": "2.27-4.4 oz. Select Varieties Lunchables",
+      "category": "prepared_food",
+      "brand": "Lunchables",
+      "size": "2.27-4.4 oz",
+      "sale_type": "multi_buy",
+      "multi_buy": "5 for $5",
+      "price": 1.00,
+      "unit": "ea"
+    },
+    {
+      "id": "ice_cream_tillamook",
+      "name": "Tillamook 48 oz. Select Varieties Ice Cream",
+      "category": "frozen",
+      "brand": "Tillamook",
+      "size": "48 oz",
+      "price": 3.99,
+      "unit": "container",
+      "perks_exclusive": true,
+      "non_perks_price": 4.59
+    },
+    {
+      "id": "chips_lays",
+      "name": "Lay's or Tostitos Lay's 5-8 oz. Select Varieties Chips",
+      "category": "snacks",
+      "brand": "Lay's/Tostitos",
+      "size": "5-8 oz",
+      "price": 2.49,
+      "unit": "bag",
+      "discount_percent": 50,
+      "conditions": "With Purchase of 3 or More in a Single Transaction"
+    },
+    {
+      "id": "frozen_dinners_hungry_man",
+      "name": "Hungry Man 16-18.7 oz. Select Varieties Frozen Dinners",
+      "category": "frozen",
+      "brand": "Hungry Man",
+      "size": "16-18.7 oz",
+      "price": 2.99,
+      "unit": "ea",
+      "digital_coupon": 0.50,
+      "final_price_after_coupon": 2.49,
+      "limit": 5
+    },
+    {
+      "id": "hot_pockets",
+      "name": "Nestle 4 ct. Select Varieties Hot Pockets",
+      "category": "frozen",
+      "brand": "Nestle",
+      "size": "4 ct",
+      "price": 3.39,
+      "unit": "box",
+      "digital_coupon": 0.50,
+      "final_price_after_coupon": 2.89,
+      "limit": 5
+    },
+    {
+      "id": "toaster_strudels",
+      "name": "Pillsbury 12 ct. Select Varieties Toaster Strudels",
+      "category": "frozen",
+      "brand": "Pillsbury",
+      "size": "12 ct",
+      "price": 3.99,
+      "unit": "box",
+      "digital_coupon": 1.50,
+      "final_price_after_coupon": 2.49,
+      "limit": 5
+    },
+    {
+      "id": "hot_cocoa",
+      "name": "Stephens 14 oz. Select Varieties Hot Cocoa",
+      "category": "beverages",
+      "brand": "Stephens",
+      "size": "14 oz",
+      "price": 4.99,
+      "unit": "container",
+      "digital_coupon": 1.00,
+      "final_price_after_coupon": 3.99,
+      "limit": 5
+    },
+    {
+      "id": "pizza_rolls",
+      "name": "Totino's 130 ct. Select Varieties Pizza Rolls",
+      "category": "frozen",
+      "brand": "Totino's",
+      "size": "130 ct",
+      "price": 9.99,
+      "unit": "bag",
+      "digital_coupon": 3.00,
+      "final_price_after_coupon": 6.99,
+      "limit": 5
+    },
+    {
+      "id": "pop_tarts",
+      "name": "Kellogg's 6-8 ct. Rice Krispies Treats, Nutri-Grain Bars or Select Varieties Pop-Tarts",
+      "category": "breakfast",
+      "brand": "Kellogg's",
+      "size": "6-8 ct",
+      "price": 1.79,
+      "unit": "box",
+      "digital_coupon": 1.00,
+      "final_price_after_coupon": 0.79,
+      "discount_percent": 45,
+      "limit": 5
+    },
+    {
+      "id": "yogurt",
+      "name": "Yoplait 5.6-6 oz. Select Varieties Yogurt",
+      "category": "dairy",
+      "brand": "Yoplait",
+      "size": "5.6-6 oz",
+      "sale_type": "multi_buy",
+      "multi_buy": "10 for $5",
+      "price": 0.50,
+      "unit": "container",
+      "digital_coupon": 1.00,
+      "must_buy": 10,
+      "limit": 5
+    },
+    {
+      "id": "mac_cheese",
+      "name": "Kraft 5.5-11 oz. Select Varieties Macaroni & Cheese",
+      "category": "pantry",
+      "brand": "Kraft",
+      "size": "5.5-11 oz",
+      "sale_type": "multi_buy",
+      "multi_buy": "5 for $5",
+      "price": 1.00,
+      "unit": "box",
+      "discount_percent": 45
+    },
+    {
+      "id": "green_beans",
+      "name": "Libby's 11-15 oz. Select Varieties Whole Kernel Sweet Corn or Green Beans Vegetables",
+      "category": "canned_goods",
+      "brand": "Libby's",
+      "size": "11-15 oz",
+      "price": 0.99,
+      "unit": "can"
+    },
+    {
+      "id": "life_cereal",
+      "name": "Quaker 24.5 oz. Select Varieties Life Cereal",
+      "category": "breakfast",
+      "brand": "Quaker",
+      "size": "24.5 oz",
+      "price": 5.49,
+      "unit": "box"
+    },
+    {
+      "id": "cheerios",
+      "name": "Cheerios 5.6-8.9 oz. Microwave Cereal 4 ct. Select Varieties Soda",
+      "category": "breakfast",
+      "brand": "Cheerios",
+      "size": "5.6-8.9 oz",
+      "sale_type": "multi_buy",
+      "multi_buy": "4 for $5",
+      "price": 1.25,
+      "unit": "box"
+    },
+    {
+      "id": "jello",
+      "name": "Jell-O 0.6-6 oz. Select Varieties Gelatin or Pudding",
+      "category": "pantry",
+      "brand": "Jell-O",
+      "size": "0.6-6 oz",
+      "sale_type": "multi_buy",
+      "multi_buy": "3 for $5",
+      "price": 1.67,
+      "unit": "box"
+    },
+    {
+      "id": "crackers",
+      "name": "Cheez-It 3.5-14 oz. Select Varieties Crackers",
+      "category": "snacks",
+      "brand": "Cheez-It",
+      "size": "3.5-14 oz",
+      "price": 3.49,
+      "unit": "box"
+    },
+    {
+      "id": "vegetable_juice",
+      "name": "V8 46 oz. Select Varieties Vegetable Juice",
+      "category": "beverages",
+      "brand": "V8",
+      "size": "46 oz",
+      "sale_type": "multi_buy",
+      "multi_buy": "2 for $6",
+      "price": 3.00,
+      "unit": "bottle"
+    },
+    {
+      "id": "chips_tostitos",
+      "name": "Tostitos, Fritos or Cheetos 3-15.5 oz. Select Varieties Chips",
+      "category": "snacks",
+      "brand": "Frito-Lay",
+      "size": "3-15.5 oz",
+      "price": 3.99,
+      "unit": "bag"
+    },
+    {
+      "id": "chips_party_size",
+      "name": "Tim's or Hawaiian 13 oz. Select Varieties Chips",
+      "category": "snacks",
+      "size": "13 oz",
+      "price": 3.99,
+      "unit": "bag",
+      "package_type": "party_size"
+    },
+    {
+      "id": "monster_energy",
+      "name": "16 oz. Cans Monster",
+      "category": "beverages",
+      "brand": "Monster",
+      "size": "16 oz",
+      "price": 1.75,
+      "unit": "can",
+      "conditions": "With Purchase of 12 or More in a Single Transaction"
+    },
+    {
+      "id": "wonder_buns",
+      "name": "Wonder Sesame Seed, 6 ct. Bagels or 8 ct. Hamburger or 6 ct. Hot Dog or 8 ct. Hamburger Buns",
+      "category": "bakery",
+      "brand": "Wonder",
+      "price": 1.99,
+      "unit": "pkg",
+      "discount_percent": 45
+    },
+    {
+      "id": "tortilla_chips",
+      "name": "Don Julio 14-18 oz. Select Varieties Tortilla Chips",
+      "category": "snacks",
+      "brand": "Don Julio",
+      "size": "14-18 oz",
+      "sale_type": "multi_buy",
+      "multi_buy": "2 for $7",
+      "price": 3.50,
+      "unit": "bag"
+    }
+  ],
+  "digital_coupons": {
+    "available": true,
+    "limit_per_customer": 5,
+    "description": "Save Hundreds Every Week with Digital Coupons"
+  },
+  "special_programs": {
+    "full_circle": {
+      "description": "Buy $30, Save $5 on all Full Circle Products",
+      "minimum_purchase": 30,
+      "discount": 5,
+      "rewards_members_only": true
+    },
+    "olly_vitamins": {
+      "description": "Save $5 When you spend $15 on Olly Vitamins & Supplements",
+      "minimum_purchase": 15,
+      "discount": 5
+    },
+    "simply_done_salt": {
+      "description": "Buy 10 Get the 11th FREE - Extra Coarse or Pellet Simply Done Solar Salt",
+      "buy_quantity": 10,
+      "get_free": 1,
+      "product": "Simply Done Solar Salt",
+      "rewards_members_only": true
+    }
+  }
+}

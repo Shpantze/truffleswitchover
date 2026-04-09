@@ -16,7 +16,8 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.klantz.linsgrocery"
     },
     "web": {
       "bundler": "metro",
@@ -33,10 +34,21 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
-      ]
+      ],
+      "expo-secure-store",
+      "expo-font",
+      "expo-web-browser"
     ],
     "experiments": {
-      "typedRoutes": true
-    }
+      "typedRoutes": true,
+      "reactCompiler": true,
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "aa426a19-6fcb-45ff-ae67-545789376576"
+      }
+    },
+    "owner": "klantz"
   }
 }

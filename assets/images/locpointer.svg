@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Grafika (https://www.grafika.cc/) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40.97" height="59.44" viewBox="0 0 40.97 59.44" preserveAspectRatio="xMidYMid meet">
+	<g transform="matrix(1, 0, 0, 1, 20.5267333984375, 29.608861923217773)">
+		<path transform="matrix(1, 0, 0, 1, 0, -0.86798095703125)" d="M0,28.63 C5.4,20.43 18.76,1.68 18.37,-9.14 C18.01,-18.85 12.98,-22.95 8.04,-25.04 C3.09,-27.12 -1.78,-27.19 -7.25,-25.39 C-10.89,-24.2 -18.19,-19.09 -18.45,-9.14 C-18.72,1.01 -5.81,19.65 0,28.63 Z" fill-rule="evenodd" style="fill:none;stroke:#FFFFFF;stroke-linecap:round;stroke-linejoin:round;stroke-width:4.14;" />
+		<path transform="matrix(1, 0, 0, 1, -0.3946704864501953, -0.8651676177978516)" d="M0,-16.82 C4.16,-17.11 8.37,-13.26 8.04,-9.14 C8.22,-5.07 4.02,-1.21 0,-1.46 C-3.82,-1.46 -7.25,-5.3 -7.25,-9.14 C-7.25,-12.98 -3.82,-16.82 0,-16.82 Z" fill-rule="evenodd" style="fill:none;stroke:#FFFFFF;stroke-linecap:round;stroke-linejoin:round;stroke-width:4.14;" />
+	</g>
+</svg>
